@@ -4,8 +4,10 @@
 
 | Платформа | Требования | Скачать |
 | --- | --- | --- |
-| macOS | macOS 14+, Apple Silicon и Intel | [1.0.22 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.22/Sinergium-Antiblock-1.0.22-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.22/Sinergium-Antiblock-1.0.22-macOS-universal.zip) |
-| Windows | Windows 10/11 x64 | [1.0.23 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.23/Sinergium-Antiblock-1.0.23-Windows-x64-Portable.exe) |
+| macOS | macOS 14+, Apple Silicon и Intel | [1.0.24 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.24/Sinergium-Antiblock-1.0.24-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.24/Sinergium-Antiblock-1.0.24-macOS-universal.zip) |
+| Windows | Windows 10/11 x64 | [1.0.24 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.24/Sinergium-Antiblock-1.0.24-Windows-x64-Portable.exe) |
+
+В Клодздец 1.0.24 для Mac и Windows уточнена проверка соединений Claude. Если за 15 секунд Claude соединялся с локальным прокси, а открытые UDP-сокеты не отправили пакетов, оценка за прокси сохраняется. Если данные об отправке недоступны или получатель неизвестен, карточка поясняет причину серого статуса. Если обнаружено соединение вне localhost, в деталях видны адрес и порт.
 
 В Клодздец 1.0.23 для Windows исправлено боковое меню. После входа и восстановления сохранённой сессии в левой панели снова видны «Проверка» и «Скачки IP». Чтобы вернуться из раздела Claude на главный экран, нажмите «Проверка».
 
@@ -35,7 +37,7 @@ VPN-профили не снижают оценку: если они не най
 
 На Windows скачайте и запустите EXE. На Mac перенесите приложение из DMG в «Программы». Чтобы открыть окно обновления вручную, нажмите на версию внизу меню. На Windows также можно выбрать «Обновления приложения…» в трее, на Mac — «Проверить обновления…» в меню значка приложения. Каналы остаются прежними: `macos/stable` и `windows-portable-v3/stable`. Приложения получают только обновления своей платформы и проверяют криптографическую подпись перед установкой.
 
-**Обновление Windows.** Версия 1.0.22 получает исправление автоматически. Если у вас 1.0.21 или более ранняя версия, обновите приложение вручную. Скачайте EXE из таблицы выше, щёлкните правой кнопкой по значку приложения рядом с часами и выберите «Завершить Клодздец». Если вы запускали portable EXE, замените его скачанным файлом. Для существующего ярлыка сохраните прежние имя и расположение EXE. Затем запустите новый EXE. Журнал, настройки и сохранённый вход хранятся отдельно от файла приложения.
+**Обновление Windows.** Версии 1.0.22 и 1.0.23 получают 1.0.24 автоматически. Если у вас 1.0.21 или более ранняя версия, обновите приложение вручную. Скачайте EXE из таблицы выше, щёлкните правой кнопкой по значку приложения рядом с часами и выберите «Завершить Клодздец». Если вы запускали portable EXE, замените его скачанным файлом. Для существующего ярлыка сохраните прежние имя и расположение EXE. Затем запустите новый EXE. Журнал, настройки и сохранённый вход хранятся отдельно от файла приложения.
 
 Mac подписан Developer ID и прошёл нотарификацию Apple. Windows EXE пока без Authenticode издателя, поэтому SmartScreen может показать предупреждение при первом запуске. Подпись канала обновлений проверяется отдельно.
 
