@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Обновления Клодздец</description>
     <language>ru</language>
     <item>
-      <title>Клодздец 1.0.22</title>
-      <pubDate>Thu, 19 Nov 2026 15:17:14 GMT</pubDate>
-      <sparkle:version>51</sparkle:version>
-      <sparkle:shortVersionString>1.0.22</sparkle:shortVersionString>
+      <title>Клодздец 1.0.24</title>
+      <pubDate>Tue, 01 Dec 2026 16:06:59 GMT</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.0.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description>Обновление приложения. Настройки и журнал IP сохраняются.</description>
-      <enclosure url="https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.22/Sinergium-Antiblock-1.0.22-macOS-universal.zip" sparkle:edSignature="zmYjcGzv/zIDn6nnQndVOVVn4mDUC+a7grM2sFkdvmVY3WlrH5HJ5L4fyLxpth9xa0zx2iKgOSjzm/1okg8IBQ==" length="4478603" type="application/octet-stream"></enclosure>
+      <enclosure url="https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.24/Sinergium-Antiblock-1.0.24-macOS-universal.zip" sparkle:edSignature="GuFbWSzaYEiD63NlF0MTFicNVYtk7eO5A0XmFyxZgpi99jqGTSgtoCVkrHD36+ZfhqJXOHXm2OsRbEH9QAekCw==" length="4522411" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 2B4CW0BwtZrx+GvlwhXk67XeR/iYTPzSb+CpwZGal1/GYtrz1UsuZMa+7+Fkfu3k0fVjcF1hUFRonbsL405GAQ==
+edSignature: eR6u2LuL3tNqdisAatvWaZTIh1Mfl7o4R7H+9uYzHG/NOZF2NhIjTOogsPDNJxByuXt3BwtnFJW/5kvxpTLVDg==
 length: 1424
 -->
