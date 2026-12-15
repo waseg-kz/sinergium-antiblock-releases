@@ -4,12 +4,16 @@
 
 | Платформа | Требования | Скачать |
 | --- | --- | --- |
-| macOS | macOS 14+, Apple Silicon и Intel | [1.0.25 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.25/Sinergium-Antiblock-1.0.25-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.25/Sinergium-Antiblock-1.0.25-macOS-universal.zip) |
-| Windows | Windows 10/11 x64 | [1.0.25 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.25/Sinergium-Antiblock-1.0.25-Windows-x64-Portable.exe) |
+| macOS | macOS 14+, Apple Silicon и Intel | [1.0.26 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.26/Sinergium-Antiblock-1.0.26-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.26/Sinergium-Antiblock-1.0.26-macOS-universal.zip) |
+| Windows | Windows 10/11 x64 | [1.0.26 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.26/Sinergium-Antiblock-1.0.26-Windows-x64-Portable.exe) |
+
+В Клодздец 1.0.26 для Mac и Windows IP браузера учитывается до следующей проверки браузера. Смена сети или истечение суток сами по себе больше не снижают оценку с 5 до 4. Время проверки сохраняется.
+
+Чтобы обновить IP браузера, нажмите «Повторить проверку». Это пригодится после смены VPN или фонового перезапуска приложения, если браузер ещё не проверялся.
 
 В Клодздец 1.0.25 для Mac и Windows вход через Пачку запоминается на этом компьютере. Действующий вход сохранится автоматически. Если прежняя сессия уже истекла, понадобится ещё один код. Приложение продолжит проверять доступ сотрудника через сервер.
 
-После смены сети старый IP браузера больше не влияет на оценку. Чтобы получить полный результат, нажмите «Повторить проверку». Исправлены журнал смены страны, возобновление мониторинга и отображение расхождений часовых поясов.
+В версии 1.0.25 также исправлены журнал смены страны, возобновление мониторинга и отображение расхождений часовых поясов.
 
 В Клодздец 1.0.24 для Mac и Windows уточнена проверка соединений Claude. Если за 15 секунд Claude соединялся с локальным прокси, а открытые UDP-сокеты не отправили пакетов, оценка за прокси сохраняется. Если данные об отправке недоступны или получатель неизвестен, карточка поясняет причину серого статуса. Если обнаружено соединение вне localhost, в деталях видны адрес и порт.
 
