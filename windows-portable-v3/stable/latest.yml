@@ -1,16 +1,16 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "files": [
     {
-      "url": "https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.26/Sinergium-Antiblock-1.0.26-Windows-x64-Portable.exe",
-      "sha512": "RtRu0HUwv5EC929mlbgw30p07RXbofArC3kLjZOp5+X/ofRR3AxGv1Zy8U+hcGwfGtYpY5GIXfDMYNhgDA0YCA==",
-      "size": 114693769
+      "url": "https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.27/Sinergium-Antiblock-1.0.27-Windows-x64-Portable.exe",
+      "sha512": "W2rHbTLy8ToPEyiGYcoPcGZ4SZtpVFz3GqIvYkhvq2MlbuX+1U2+ei8jnRXIDBp7kvCYJvLXu60upHGVIu4+Gw==",
+      "size": 114713461
     }
   ],
-  "path": "https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.26/Sinergium-Antiblock-1.0.26-Windows-x64-Portable.exe",
-  "sha512": "RtRu0HUwv5EC929mlbgw30p07RXbofArC3kLjZOp5+X/ofRR3AxGv1Zy8U+hcGwfGtYpY5GIXfDMYNhgDA0YCA==",
-  "releaseDate": "2026-12-15T15:04:41.292Z",
-  "releaseName": "Клодздец 1.0.26",
+  "path": "https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.27/Sinergium-Antiblock-1.0.27-Windows-x64-Portable.exe",
+  "sha512": "W2rHbTLy8ToPEyiGYcoPcGZ4SZtpVFz3GqIvYkhvq2MlbuX+1U2+ei8jnRXIDBp7kvCYJvLXu60upHGVIu4+Gw==",
+  "releaseDate": "2026-12-18T15:28:16.994Z",
+  "releaseName": "Клодздец 1.0.27",
   "antiblockPlatform": "windows",
   "antiblockChannel": "stable",
   "antiblockProtocol": 2,
