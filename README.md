@@ -4,12 +4,14 @@
 
 | Платформа | Требования | Скачать |
 | --- | --- | --- |
-| macOS | macOS 14+, Apple Silicon и Intel | [1.0.26 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.26/Sinergium-Antiblock-1.0.26-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.26/Sinergium-Antiblock-1.0.26-macOS-universal.zip) |
-| Windows | Windows 10/11 x64 | [1.0.26 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.26/Sinergium-Antiblock-1.0.26-Windows-x64-Portable.exe) |
+| macOS | macOS 14+, Apple Silicon и Intel | [1.0.27 — DMG](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.27/Sinergium-Antiblock-1.0.27-macOS-universal.dmg) · [ZIP](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.27/Sinergium-Antiblock-1.0.27-macOS-universal.zip) |
+| Windows | Windows 10/11 x64 | [1.0.27 — portable EXE без установки](https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/windows-portable/v1.0.27/Sinergium-Antiblock-1.0.27-Windows-x64-Portable.exe) |
 
-В Клодздец 1.0.26 для Mac и Windows IP браузера учитывается до следующей проверки браузера. Смена сети или истечение суток сами по себе больше не снижают оценку с 5 до 4. Время проверки сохраняется.
+**Что изменилось в 1.0.27**
 
-Чтобы обновить IP браузера, нажмите «Повторить проверку». Это пригодится после смены VPN или фонового перезапуска приложения, если браузер ещё не проверялся.
+Клодздец сохраняет на компьютере результат последней успешной проверки браузера отдельно для каждой учётной записи. IP, страна, языки, часовой пояс и исходная дата сохраняются после перезапуска и обновления. Если браузер не ответил или передал неполные данные, в оценке остаётся предыдущий результат.
+
+**После перехода с 1.0.26** нажмите «Повторить проверку» и дождитесь результата во вкладке браузера. В дальнейшем повторяйте проверку, когда хотите обновить данные, например после смены VPN.
 
 В Клодздец 1.0.25 для Mac и Windows вход через Пачку запоминается на этом компьютере. Действующий вход сохранится автоматически. Если прежняя сессия уже истекла, понадобится ещё один код. Приложение продолжит проверять доступ сотрудника через сервер.
 
