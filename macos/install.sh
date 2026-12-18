@@ -1,14 +1,14 @@
 #!/bin/bash
-# Клодздец: установка подписанного и нотарифицированного выпуска 1.0.26.
+# Клодздец: установка подписанного и нотарифицированного выпуска 1.0.27.
 # Сохраняет quarantine и проверяет решение Gatekeeper перед установкой.
 # Не меняет Gatekeeper, SIP, настройки сети или разрешения пользователя.
 set -euo pipefail
 umask 077
 
-VERSION='1.0.26'
-BUILD='54'
-ZIP_URL='https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.26/Sinergium-Antiblock-1.0.26-macOS-universal.zip'
-ZIP_SHA256='166686dd63d967a473e85ebb2664e8604e6afbdc765f973fe039749aa302afe6'
+VERSION='1.0.27'
+BUILD='55'
+ZIP_URL='https://github.com/waseg-kz/sinergium-antiblock-releases/releases/download/macos/v1.0.27/Sinergium-Antiblock-1.0.27-macOS-universal.zip'
+ZIP_SHA256='22070f6d7e9ba580ef69e7dc2d7cf27defa11d9244bcecae375eb2f6a2c9750f'
 MIN_OS='14.0'
 TEAM_ID='LGH79DQVGP'
 APP_NAME='Клодздец.app'
